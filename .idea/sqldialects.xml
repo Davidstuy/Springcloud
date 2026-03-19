@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/../黑马商城微服务/hm-cart.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../黑马商城微服务/hm-item.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../黑马商城微服务/hm-pay.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../黑马商城微服务/hm-trade.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../黑马商城微服务/hm-user.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../黑马商城微服务/nacos.sql" dialect="MySQL" />
+  </component>
+</project>
